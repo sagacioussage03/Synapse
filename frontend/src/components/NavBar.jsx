@@ -5,6 +5,7 @@ const links = [
   { to: '/camera', label: 'Live Feed', icon: '👁️' },
   { to: '/health', label: 'Health', icon: '📊' },
   { to: '/services', label: 'Services', icon: '🔗' },
+  { to: '/cron', label: 'Cron', icon: '⏰' },
 ];
 
 export default function NavBar() {

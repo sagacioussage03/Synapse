@@ -4,6 +4,7 @@ import DashboardPage from './features/dashboard/DashboardPage';
 import CameraPage from './features/camera/CameraPage';
 import HealthPage from './features/health/HealthPage';
 import ServicesPage from './features/bots/BotsPage';
+import CronJobsPage from './features/cronjobs/CronJobsPage';
 import './App.css';
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
             <Route path="/camera" element={<CameraPage />} />
             <Route path="/health" element={<HealthPage />} />
             <Route path="/services" element={<ServicesPage />} />
+            <Route path="/cron" element={<CronJobsPage />} />
           </Routes>
         </main>
       </div>

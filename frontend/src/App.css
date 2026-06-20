@@ -850,6 +850,108 @@
   border-color: rgba(239, 68, 68, 0.25);
 }
 
+/* ── Cron Jobs ───────────────────────────────────── */
+
+.cron-daemon-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: all 0.3s ease;
+}
+
+.cron-daemon-bar--on {
+  border-color: rgba(0, 232, 123, 0.15);
+  box-shadow: 0 0 20px rgba(0, 232, 123, 0.04);
+}
+
+.cron-daemon-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cron-daemon-status {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.cron-daemon-hint {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.cron-daemon-toggle {
+  width: 52px;
+  height: 28px;
+}
+
+.cron-daemon-toggle .svc-toggle-knob {
+  width: 20px;
+  height: 20px;
+}
+
+.cron-daemon-toggle.svc-toggle--on .svc-toggle-knob {
+  left: 27px;
+}
+
+.cron-details {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.cron-schedule-pill,
+.cron-script-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.75rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.cron-schedule-pill {
+  background: rgba(99, 102, 241, 0.1);
+  color: #a5b4fc;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.cron-script-pill {
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--text-muted);
+  border: 1px solid var(--border-subtle);
+  font-family: 'Cascadia Code', 'Fira Code', monospace;
+}
+
+.cron-raw-output {
+  margin-top: 4px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-inset);
+  border: 1px solid var(--border-subtle);
+  font-family: 'Cascadia Code', 'Fira Code', monospace;
+  font-size: 0.78rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 320px;
+  overflow-y: auto;
+  animation: fadeInUp 0.2s ease-out;
+}
+
 /* ── Responsive ──────────────────────────────────── */
 
 @media (max-width: 640px) {

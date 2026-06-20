@@ -33,3 +33,11 @@ export const servicesApi = {
   start: (id) => axios.post(`${API_BASE}/services/${id}/start`),
   stop: (id) => axios.post(`${API_BASE}/services/${id}/stop`),
 };
+
+export const cronApi = {
+  getJobs:       () => axios.get(`${API_BASE}/api/cron-jobs`),
+  toggleJob:     (id, enabled) => axios.post(`${API_BASE}/api/cron-jobs/${id}/toggle`, { enabled }),
+  getDaemon:     () => axios.get(`${API_BASE}/api/cron-jobs/daemon`),
+  toggleDaemon:  (enabled) => axios.post(`${API_BASE}/api/cron-jobs/daemon`, { enabled }),
+  getRawCrontab: () => axios.get(`${API_BASE}/api/cron-jobs/crontab-raw`),
+};

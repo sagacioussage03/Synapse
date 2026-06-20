@@ -7,6 +7,7 @@ from logger import setup_logging, get_logger
 from config import load_config, get_services
 from routers import hardware, system
 from routers.services import router as services_router
+from routers.cronjobs import router as cronjobs_router
 
 logger = get_logger("core")
 
@@ -51,6 +52,7 @@ async def log_requests(request: Request, call_next):
 app.include_router(hardware.router)
 app.include_router(system.router)
 app.include_router(services_router)
+app.include_router(cronjobs_router)
 
 
 @app.get("/")
