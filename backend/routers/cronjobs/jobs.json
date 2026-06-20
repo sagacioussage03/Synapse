@@ -8,4 +8,13 @@
     "enabled": true,
     "created_at": "2026-06-20T16:00:00+05:30"
   }
+  {
+    "id": "news_reader",
+    "name": "News Reader",
+    "description": "Recites News out loud",
+    "script": "news_reader/news_reader_reminder.sh",
+    "cron_expression": "5 8 * * *",
+    "enabled": true,
+    "created_at": "2026-06-20T16:00:00+06:30"
+  }
 ]
