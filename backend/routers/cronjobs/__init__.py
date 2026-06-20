@@ -23,7 +23,7 @@ router = APIRouter(prefix="/api/cron-jobs", tags=["Cron Jobs"])
 
 HOME = os.path.expanduser("~")
 CRON_JOBS_DIR = os.path.join(HOME, "projects", "cron-jobs")
-JOBS_JSON = os.path.join(CRON_JOBS_DIR, "jobs.json")
+JOBS_JSON = os.path.join(os.path.dirname(__file__), "jobs.json")
 
 
 # ── Request models ───────────────────────────────────────
