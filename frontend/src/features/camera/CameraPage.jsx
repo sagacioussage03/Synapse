@@ -1,9 +1,9 @@
 import PageSection from '../../components/layout/PageSection';
 
 export default function CameraPage() {
-  const streamUrl = import.meta.env.VITE_API_BASE
-    ? `${import.meta.env.VITE_API_BASE.replace(':8000', ':8081')}/video`
-    : 'http://localhost:8081/video';
+  // IP Webcam runs on the phone too, so follow the host in the address bar.
+  const streamUrl = import.meta.env.VITE_CAMERA_URL
+    || `http://${window.location.hostname}:8081/video`;
 
   return (
     <div className="app-main">

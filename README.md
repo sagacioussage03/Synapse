@@ -159,9 +159,7 @@ Find the phone's IP with `ifconfig` or `termux-wifi-connectioninfo`.
 1. `VITE_API_BASE` from `frontend/.env` / `.env.local`, if set.
 2. Otherwise `http://<hostname you typed in the browser>:8000`.
 
-Option 2 needs no maintenance and survives IP changes. **Prefer leaving `VITE_API_BASE` unset.** If you set it, it must match the phone's current address, and it also decides the camera URL (the `:8000` is swapped for `:8081`).
-
-The `.env` files are git-ignored.
+This needs no maintenance and survives IP changes. **Leave `VITE_API_BASE` unset** (there is no `.env` file by default). The Live Feed page works the same way: it uses `http://<same host>:8081/video`, overridable with `VITE_CAMERA_URL`. `.env` files are git-ignored.
 
 ### `config.yaml`
 
