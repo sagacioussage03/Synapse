@@ -22,7 +22,7 @@ router = APIRouter(prefix="/api/cron-jobs", tags=["Cron Jobs"])
 # ── Paths ────────────────────────────────────────────────
 
 HOME = os.path.expanduser("~")
-CRON_JOBS_DIR = os.path.join(HOME, "projects", "cron-jobs")
+CRON_JOBS_DIR = os.path.join(HOME, "projects", "Dendrite-cron-jobs")
 JOBS_JSON = os.path.join(os.path.dirname(__file__), "jobs.json")
 
 
